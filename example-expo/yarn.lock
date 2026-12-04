@@ -2814,7 +2814,7 @@ __metadata:
     expo-splash-screen: ~58.0.11
     react: 19.3.0
     react-native: 0.88.0
-    react-native-android-widget: ./react-native-android-widget-0.25.1.tgz
+    react-native-android-widget: 0.26.0
     react-native-safe-area-context: ~5.10.1
     react-native-screens: ~4.30.0
     typescript: ~6.0.3
@@ -5543,9 +5543,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-android-widget@file:./react-native-android-widget-0.25.1.tgz::locator=android-widget-expo-example%40workspace%3A.":
-  version: 0.25.0
-  resolution: "react-native-android-widget@file:./react-native-android-widget-0.25.1.tgz::locator=android-widget-expo-example%40workspace%3A."
+"react-native-android-widget@npm:0.26.0":
+  version: 0.26.0
+  resolution: "react-native-android-widget@npm:0.26.0"
   peerDependencies:
     expo: ">=54.0.0"
     react: "*"
@@ -5553,7 +5553,7 @@ __metadata:
   peerDependenciesMeta:
     expo:
       optional: true
-  checksum: c0e052f1a6a9e73a998d526e87b9ec8fb03f8771d8a945efbe404b633fdb72f4b79b4229dd80df57de8e8f16193c7a554aad938e2a08d53b963a410d3a64d473
+  checksum: 23a09f61fba7c675d2a8b288a9031a75ae3e3bc8b731ddfcd25e50e595ab12ecbb8d264ef2c4083e8f8dfbbd226e4d8d54117a263043b07378f1d57b21d5c5ab
   languageName: node
   linkType: hard
 

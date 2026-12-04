@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Finish only the RNWidgetConfigurationActivity from the widget configuraton screen
+
 ## [0.26.0] - 2026-10-29
 
 ### Added
