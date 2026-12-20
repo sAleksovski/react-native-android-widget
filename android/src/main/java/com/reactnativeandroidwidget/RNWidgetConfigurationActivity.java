@@ -7,8 +7,6 @@ import android.os.Bundle;
 import com.facebook.react.ReactActivity;
 import com.facebook.react.ReactActivityDelegate;
 import com.facebook.react.bridge.Arguments;
-import com.facebook.react.defaults.DefaultNewArchitectureEntryPoint;
-import com.facebook.react.defaults.DefaultReactActivityDelegate;
 
 public class RNWidgetConfigurationActivity extends ReactActivity {
 
@@ -40,16 +38,13 @@ public class RNWidgetConfigurationActivity extends ReactActivity {
 
     /**
      * Returns the instance of the {@link ReactActivityDelegate}. Here we create a {@link
-     * ReactActivityDelegate} instead of {@link DefaultReactActivityDelegate} which is in the default
+     * ReactActivityDelegate} instead of {@code DefaultReactActivityDelegate} which is in the default
      * MainActivity since we need to override `getLaunchOptions` to provide initial props containing
      * the widget info.
      */
     @Override
     protected ReactActivityDelegate createReactActivityDelegate() {
-        return new DefaultReactActivityDelegate(
-            this,
-            getMainComponentName(),
-            DefaultNewArchitectureEntryPoint.getFabricEnabled()) {
+        return new ReactActivityDelegate(this, getMainComponentName()) {
 
             @Override
             public String getMainComponentName() {
